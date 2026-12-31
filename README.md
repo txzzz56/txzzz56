@@ -49,24 +49,12 @@
 | Prosjekt | Hva det gjør | Laget med |
 |---|---|---|
 | ✂️ **[Zheila's Salon](https://github.com/txzzz56/zheilas-salon)** | Fullstack bookingapp for en frisørsalong, med innlogging via engangskode på e-post | React · TypeScript · Tailwind · Express · PostgreSQL · Prisma |
-| 🚲 **[Oslo Bysykkel-analyse](https://github.com/txzzz56/oslo-bysykkel-analysis)** | Analyse av 157 500 sykkelturer som viser når syklene brukes, og hvilke stasjoner som bør få flere sykler før morgenrushet | Python · pandas · scikit-learn · Matplotlib |
-| 🌦️ **[WeatherApp](https://github.com/txzzz56/WeatherApp)** | Weather app | Java |
+| 🚲 **[Oslo Bysykkel-analyse](https://github.com/txzzz56/oslo-bysykkel-analysis)** | Analyse av 157 500 sykkelturer som viser når syklene brukes, og hvilke stasjoner som bør få flere sykler før morgenrushet | Python · SQL · pandas · scikit-learn |
+| 🌦️ **[WeatherApp](https://github.com/txzzz56/WeatherApp)** | Værapp som viser været for et valgt sted | Java |
 | 💸 **[TipCalculator](https://github.com/txzzz56/TipCalculator)** | Tipskalkulator | Kotlin |
 
 **Flere repoer:** [Queue](https://github.com/txzzz56/Queue) (Java) · [tall-liste](https://github.com/txzzz56/tall-liste) (Python) · [Eaze Helsejournal](https://github.com/txzzz56/Eaze_Helsejournal) (JavaScript, gruppeprosjekt)
 
-<img src="./assets/divider.svg" width="100%" alt="">
-
-### 📊 GitHub-statistikk
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=txzzz56&show_icons=true&theme=transparent&title_color=a855f7&icon_color=a855f7&text_color=8b949e&hide_border=true" alt="GitHub-statistikk" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=txzzz56&layout=compact&theme=transparent&title_color=a855f7&text_color=8b949e&hide_border=true" alt="Mest brukte språk" />
-</p>
-
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=txzzz56&theme=transparent&hide_border=true&ring=a855f7&fire=a855f7&currStreakLabel=a855f7&sideLabels=8b949e&dates=8b949e&currStreakNum=8b949e&sideNums=8b949e" alt="Commit-streak" />
-</p>
 
 
 <!--
