@@ -50,11 +50,19 @@
 |---|---|---|
 | ✂️ **[Zheila's Salon](https://github.com/txzzz56/zheilas-salon)** | Fullstack bookingapp for en frisørsalong, med innlogging via engangskode på e-post | React · TypeScript · Tailwind · Express · PostgreSQL · Prisma |
 | 🚲 **[Oslo Bysykkel-analyse](https://github.com/txzzz56/oslo-bysykkel-analysis)** | Analyse av 157 500 sykkelturer som viser når syklene brukes, og hvilke stasjoner som bør få flere sykler før morgenrushet | Python · SQL · pandas · scikit-learn |
-| 🌦️ **[WeatherApp](https://github.com/txzzz56/WeatherApp)** | Værapp som viser været for et valgt sted | Java |
+| 🌦️ **[WeatherApp](https://github.com/txzzz56/WeatherApp)** | Enkel app der du velger en værtype fra en nedtrekksmeny og får råd om hva du bør ha med eller ta på deg | Java · JavaFX |
 | 💸 **[TipCalculator](https://github.com/txzzz56/TipCalculator)** | Tipskalkulator | Kotlin |
 
 **Flere repoer:** [Queue](https://github.com/txzzz56/Queue) (Java) · [tall-liste](https://github.com/txzzz56/tall-liste) (Python) · [Eaze Helsejournal](https://github.com/txzzz56/Eaze_Helsejournal) (JavaScript, gruppeprosjekt)
 
+<img src="./assets/divider.svg" width="100%" alt="">
+
+### 📊 GitHub-statistikk
+
+<p align="left">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=txzzz56&theme=midnight_purple" alt="Språk brukt i repoene mine" />
+  <img height="180" src="https://streak-stats.demolab.com/?user=txzzz56&theme=midnight-purple&hide_border=true&locale=no" alt="Antall bidrag på GitHub" />
+</p>
 
 
 <!--
