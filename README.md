@@ -34,6 +34,9 @@
   <img src="https://img.shields.io/badge/Kotlin-7b2cbf?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Android_Studio-7b2cbf?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" />
   <img src="https://img.shields.io/badge/Python-7b2cbf?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/pandas-7b2cbf?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/scikit--learn-7b2cbf?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Jupyter-7b2cbf?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
   <img src="https://img.shields.io/badge/Figma-7b2cbf?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
   <img src="https://img.shields.io/badge/Git-7b2cbf?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-7b2cbf?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -46,6 +49,7 @@
 | Prosjekt | Hva det gjør | Laget med |
 |---|---|---|
 | ✂️ **[Zheila's Salon](https://github.com/txzzz56/zheilas-salon)** | Fullstack bookingapp for en frisørsalong, med innlogging via engangskode på e-post | React · TypeScript · Tailwind · Express · PostgreSQL · Prisma |
+| 🚲 **[Oslo Bysykkel-analyse](https://github.com/txzzz56/oslo-bysykkel-analysis)** | Analyse av 157 500 sykkelturer som viser når syklene brukes, og hvilke stasjoner som bør få flere sykler før morgenrushet | Python · pandas · scikit-learn · Matplotlib |
 | 🌦️ **[WeatherApp](https://github.com/txzzz56/WeatherApp)** | Weather app | Java |
 | 💸 **[TipCalculator](https://github.com/txzzz56/TipCalculator)** | Tipskalkulator | Kotlin |
 
